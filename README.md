@@ -2,5 +2,5 @@
 
 ## Description
 
-This is a [LibrePCB](https://librepcb.org) project!
+This is a [LibrePCB](https://librepcb.org) project for my W220 Project!
 
